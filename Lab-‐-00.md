@@ -50,12 +50,12 @@ Configure each node with the proper IP Address, Subnet Mask, Default Gateway, pr
 - Make sure all nodes have been joined to the domain.
 
 ## Testing and Validation
-- Perform testing to ensure that VMs can communicate with each other and with external networks.
-- Verify storage performance and availability.
-- Test failover and high availability configurations if applicable.
+- All Nodes on the network should be able to ping each other.
+- Use `nslookup`, `tracert`, and `ping` to test connectivity and DNS. 
+- Ensure Network Connectivity is up and running before starting service installation.
 
 ## Conclusion
-By following these steps, we've successfully configured a basic virtual infrastructure using VMware vSphere. This infrastructure provides a flexible and scalable platform for running virtualized workloads.
+By following these steps, we've successfully configured a basic virtual infrastructure using VMware vCenter. This infrastructure provides a flexible and scalable platform for running virtualized workloads.
 
 ## Future Considerations
-In future configurations, we may explore advanced features such as clustering, load balancing, and automation using VMware vSphere features like vCenter Server and vRealize Automation.
+In future configurations, we may explore advanced features such as Networking, Automation, and Docker. Also going forward I will remember to check if a service has been installed already when running in errors during configuration. Overall this lab was extremely successful and I'm excited for what is to come. 
