@@ -14,22 +14,30 @@ Our virtual infrastructure will consist of the following components:
 - **MGMT01-Peyton**: Microsoft 2019 Server, running Management Tools and Server Manager to monitor and control, within the domain. 
 
 ## Configuration Steps
-### 1. Virtual Cabling & Power
+### 1. Virtual Cabling & Power:
 - Ensure **FW01** is properly cabled with two network adapters, one for LAN/WAN. 
 - Make sure all nodes are cabled to a LAN adapter, instead of WAN. 
-- Start your VM's individually.
+- Start your VMs individually.
 
-### 2. Networking
+### 2. Networking Setup:
 
 Configure each node with the proper IP Address, Subnet Mask, Default Gateway, preferred DNS, Hostname, and Domain. 
-- ### **FW01-Peyton**:
 
-### 3. Networking Setup
+### **FW01-Peyton**
+
+### **WKS01-Peyton**
+
+### **AD01-Peyton**
+
+### **MGMT01-Peyton**
+
+
+### 3. Networking Setup:
 - Configure virtual switches to connect VMs internally.
 - Create VLANs if necessary for network segmentation.
 - Configure network adapters to connect to external networks if required.
 
-### 4. Storage Configuration
+### 4. Storage Configuration:
 - Set up data stores on local disks or shared storage.
 - Create virtual disks for VMs and attach them to the appropriate VMs.
 - Configure storage policies for redundancy and performance.
