@@ -8,20 +8,21 @@ We'll be using VMware vCenter as our virtualization platform for this configurat
 
 ## Components
 Our virtual infrastructure will consist of the following components:
-- **FW01-Peyton**: Physical servers running VMware ESXi hypervisor software.
-- **WKS01-Peyton**: Guest operating systems running on the ESXi hosts.
-- **AD01-Peyton**: Virtual switches, VLANs, and network adapters to connect VMs and external networks.
-- **MGMT01-Peyton**: Datastores and virtual disks for storing VM data.
+- **FW01-Peyton**: FreeBSD Software, running a pfSense open source firewall.
+- **WKS01-Peyton**: A Workstation, used to configure FW01-Peyton.
+- **AD01-Peyton**: An Active Directory Server, which will host our domain; `peyton.local`
+- **MGMT01-Peyton**: Microsoft 2019 Server, running Management Tools and Server Manager to monitor and control, within the domain. 
 
 ## Configuration Steps
-### 1. Installation of ESXi Hosts
-- Install VMware ESXi on the physical servers following VMware's installation guide.
-- Configure basic network settings such as IP addresses and DNS.
+### 1. Virtual Cabling & Power
+- Ensure **FW01** is properly cabled with two network adapters, one for LAN/WAN. 
+- Make sure all nodes are cabled to a LAN adapter, instead of WAN. 
+- Start your VM's individually.
 
-### 2. Create Virtual Machines
-- Use the vSphere Client to create new VMs.
-- Specify the guest operating system, CPU, memory, and disk requirements for each VM.
-- Install the guest operating systems (e.g., Windows Server, Linux distributions) on the VMs.
+### 2. Networking
+
+Configure each node with the proper IP Address, Subnet Mask, Default Gateway, preferred DNS, Hostname, and Domain. 
+- ### **FW01-Peyton**:
 
 ### 3. Networking Setup
 - Configure virtual switches to connect VMs internally.
