@@ -1,4 +1,8 @@
 # Tech Journal: Basic Virtual Infrastructure Configuration
+**Peyton Pajak-Leavy**
+
+SYS-265:
+
 <img width="401" alt="image" src="https://github.com/Peytonvt/SYS-265/assets/122904217/eee9ce1b-0346-4cdd-8d98-237166b8446a">
 
 ## Introduction
