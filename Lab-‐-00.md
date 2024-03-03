@@ -21,15 +21,23 @@ Our virtual infrastructure will consist of the following components:
 
 ### 2. Networking Setup:
 
-Configure each node with the proper IP Address, Subnet Mask, Default Gateway, preferred DNS, Hostname, and Domain. 
+Configure each node with the proper IP Address, Subnet Mask, Default Gateway, preferred DNS, Hostname, and Domain (`peyton.local`). 
+
 
 - **FW01-Peyton**
 
+LAN IP: `10.0.5.2/24`, WAN IP: `10.0.17.114/24`, Upstream WAN GW: `10.0.17.2/24`
+
+Primary DNS: `8.8.8.8`, Hostname: `FW01-Peyton`
+
+Uncheck block "**RFC198**"
 - **WKS01-Peyton**
 
-### **AD01-Peyton**
+IP Addr: `10.0.5.100/24`, Gateway/DNS: `10.0.5.2`
+- **AD01-Peyton**
 
-### **MGMT01-Peyton**
+
+- **MGMT01-Peyton**
 
 
 ### 3. Networking Setup:
