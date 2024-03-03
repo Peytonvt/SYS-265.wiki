@@ -23,9 +23,9 @@ Our virtual infrastructure will consist of the following components:
 
 Configure each node with the proper IP Address, Subnet Mask, Default Gateway, preferred DNS, Hostname, and Domain. 
 
-### **FW01-Peyton**
+- **FW01-Peyton**
 
-### **WKS01-Peyton**
+- **WKS01-Peyton**
 
 ### **AD01-Peyton**
 
