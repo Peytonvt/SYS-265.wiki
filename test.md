@@ -1,26 +1,38 @@
-- **FW01-Peyton**
+# Tech Journal: Containerization with Docker
+Peyton Pajak-Leavy
 
-LAN IP: `10.0.5.2/24`
+SYS-265:
 
-WAN IP: `10.0.17.114/24`
+## Introduction
+This tech journal documents the process of setting up a Docker environment on a Ubuntu 22.04 LTS titled docker01-peyton. The lab involves configuring networking, installing Docker, Docker Compose, and running various Docker containers, including setting up a WordPress installation using Docker Compose.
 
-Upstream WAN GW: `10.0.17.2/24`, Primary DNS: `8.8.8.8`
+## Virtualization Platform
+We'll be using VMware vCenter as our virtualization platform for this lab configuration.
 
-Uncheck "Block RFC198"
-- **WKS01-Peyton**
+## Components
+Our virtual infrastructure consists of:
+- **docker01**: Ubuntu 22.04 LTS cloud server serving as the Docker host.
 
-IP Address: `10.0.5.100/24`
+## Configuration Steps
+### 1. Networking Configuration:
+- Configure static IP address using netplan in `/etc/netplan/00-installer-config.yaml`.
+- Update `etc/hostname/` to save the new hostname.
+- Manually update the hostname and the hosts file.
 
-Gateway/DNS: `10.0.5.2`, Primary DNS (Post-AD-Install): `10.0.5.5`
-- **AD01-Peyton**
+### 2. Docker Installation:
+- Install Docker on Ubuntu 22.04 LTS using the official Docker installation guide.
 
-IP Address: `10.0.5.5/24`
+### 3. Docker Compose Installation:
+- Install Docker Compose on Ubuntu 22.04 LTS using the official Docker Compose installation guide.
 
-Default Gateway: `10.0.5.2`, Primary DNS: `10.0.5.2`
+### 4. Dockerized WordPress:
+- Use Docker Compose to set up a WordPress installation, including operating system, software, and database dependencies, using the `awesome-compose` GitHub repository.
 
+## Testing and Validation
+- Perform various tests to ensure Docker installation, Docker Compose installation, and Dockerized WordPress setup are functioning correctly.
 
-- **MGMT01-Peyton**
+## Conclusion
+After completing this lab, we have successfully configured a Docker environment on an Ubuntu 22.04 LTS machine and set up a basic WordPress installation using Docker Compose command. This infrastructure provides a platform for running and managing containerized applications efficiently.
 
-IP Address: `10.0.5.10/24`
-
-Default Gateway: `10.0.5.2`, Primary DNS: `10.0.5.5`
+## Future Considerations
+In future configurations, we may explore more advanced Docker features, such as Docker swarm, Docker security, and Docker networking concepts like overlay networks. Additionally, further optimization and automation of Docker setups could be considered to improve efficiency and scalability.
