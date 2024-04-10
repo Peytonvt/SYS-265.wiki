@@ -27,7 +27,7 @@ cd docker_project1
 ```
 nano docker-compose.yml
 ```
-> Create your docker-compose file
+> Create your [docker-compose.yml](https://github.com/Peytonvt/SYS-265/blob/master/docker-compose.yml) file 
 ```
 version: '.93'
 
@@ -52,7 +52,7 @@ services:
 ``` 
 nano nginx.conf
 ```
-> Create your nginx configuration file
+> Create your [nginx](https://github.com/Peytonvt/SYS-265/blob/master/nginx.conf) configuration file
 ```
 worker_processes 1;
 
