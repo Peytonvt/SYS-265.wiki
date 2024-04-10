@@ -102,10 +102,10 @@ psq -h localhost -U peyton -d mydatabase
 > Upon entering the correct password, you will see the command line for your database. 
 
 ## Testing and Validation
-- If you are able to make a connection to your nginx home page via a web browser and can connect to your database using a command line, congratulations! You have now successfully configured a docker container enrolment with a front-end webserver and a back-end database!
+- If you can make a connection to your nginx home page via a web browser and can connect to your database using a command line, congratulations! You have now successfully configured a docker container enrolment with a front-end web server and a back-end database!
 
 ## Conclusion
-After completing this lab, we successfully configured a Docker environment on an Ubuntu 22.04 LTS machine and set up a basic WordPress installation using Docker Compose command. This infrastructure provides a platform for running and managing containerized applications efficiently.
+After completing this project, we will have successfully configured a Docker environment on our Unbuntu 22.04 LTS machine. This environment contains an Nginx web server as well as a PostgreSQL database. This setup lays the groundwork for efficiently running and managing docker containers. 
 
 ## Future Considerations
-In future configurations, we may explore more advanced Docker features, such as Docker swarm, Docker security, and Docker networking concepts like overlay networks. Additionally, further optimization and automation of Docker setups could be considered to improve efficiency and scalability.
+In future configurations, we may explore more advanced Docker features, such as Docker swarm, Docker security, and Docker networking concepts like overlay networks. 
