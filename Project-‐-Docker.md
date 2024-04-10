@@ -52,7 +52,7 @@ services:
 ``` 
 nano nginx.conf
 ```
-> Create your [nginx](https://github.com/Peytonvt/SYS-265/blob/master/nginx.conf) configuration file
+> Create your [nginx.conf](https://github.com/Peytonvt/SYS-265/blob/master/nginx.conf) configuration file
 ```
 worker_processes 1;
 
