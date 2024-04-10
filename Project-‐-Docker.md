@@ -103,7 +103,18 @@ psq -h localhost -U peyton -d mydatabase
 
 ## Testing and Validation
 - If you can make a connection to your nginx home page via a web browser and can connect to your database using a command line, congratulations! You have now successfully configured a docker container enrolment with a front-end web server and a back-end database!
-
+- Use the following commands for testing and validation:
+```
+docker version 
+```
+```
+docker compose version
+```
+> Use the commands to ensure docker and docker-compose are installed on the correct versions. 
+```
+psql --version
+```
+> Ensure psql is properly installed. 
 ## Conclusion
 After completing this project, we will have successfully configured a Docker environment on our Unbuntu 22.04 LTS machine. This environment contains an Nginx web server as well as a PostgreSQL database. This setup lays the groundwork for efficiently running and managing docker containers. 
 
